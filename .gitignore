@@ -1,0 +1,11 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+*.out
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
